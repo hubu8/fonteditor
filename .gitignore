@@ -22,3 +22,5 @@ demo/sync/*.svg
 dep/fonteditor-core
 
 dist
+
+electron-app/fonteditor
